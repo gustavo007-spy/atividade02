@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+<body>
+    <h1>Quiz</h1>
+
+    <form action="{% url 'correcao' %}" method="post">
+        {% csrf_token %}
+        <p>
+            Nome:
+            <input type="text" name="nome">
+        </p>
+
+        <p>
+            1. Quem normatiza o Sistema Financeiro Nacional?<br>
+            <input type="radio" name="resposta1" value="CMN">Conselho Monetário Nacional<br>
+
+            <input type="radio" name="resposta1" value="BC">Banco Central<br>
+
+            <input type="radio" name="resposta1" value="BB">Banco do Brasil
+        </p>
+
+        <p>
+            2. Qual o mercado em que ocorrem as primeiras negociações de títulos públicos?<br>
+            <input type="radio" name="resposta2" value="M2">Mercado secundário<br>
+
+            <input type="radio" name="resposta2" value="M1">Mercado primário<br>
+
+            <input type="radio" name="resposta2" value="M3">Mercado terciário
+        </p>
+
+        <p>
+            3. Qual o papel do Banco Central no Sistema Financeiro Nacional?<br>
+            <input type="radio" name="resposta3" value="01">Regular<br>
+
+            <input type="radio" name="resposta3" value="02">Executar<br>
+
+            <input type="radio" name="resposta3" value="03">Fiscalizar
+        </p>
+
+        <input type="submit" value="CORRIGIR">
+    </form>
+</body>
+</html>
